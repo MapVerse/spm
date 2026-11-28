@@ -88,6 +88,12 @@ let package = Package(
             checksum: "3e8bea18d84cdfa5ffb79f3ce889766bfea7c37957b15511bef397a083f95d18"
         ),
         
+        .binaryTarget(
+            name: "onnxruntime",
+            url: "https://artifactory.basarsoft.com.tr/artifactory/generic-release-local/pods/yolbil/YolbilMobileSDK-SPM/0.0.0009997/onnxruntime.xcframework.zip",
+            checksum: "71db335da23f4aa2209ef6b458095506aba419ec81135082aecc34c438d4d590"
+        ),
+
         .target(
             name: "YolbilMobileSDKWrapper",
             dependencies: [
@@ -102,7 +108,8 @@ let package = Package(
                 "INVflatbuffers",
                 "INVData",
                 "INVeventpp",
-                "INVAlglib"
+                "INVAlglib",
+                "onnxruntime"
 
             ],
             path: "Sources/YolbilMobileSDKWrapper",
