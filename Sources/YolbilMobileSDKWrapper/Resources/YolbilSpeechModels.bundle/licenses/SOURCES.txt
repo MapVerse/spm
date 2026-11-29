@@ -1,0 +1,9 @@
+EMA Lightning code, Apache-2.0:
+https://github.com/canberk7/ema-lightning/tree/68f54a187db55bfab119889ee27d14a384d8959b
+EMA model card declares Apache-2.0:
+https://huggingface.co/canberkkkkkk/ema-lightning/blob/e7c96f2fc0ba843cd0f86e02786655bb56f50df8/README.md
+Modification (Apache-2.0 section 4): the EMA weights are converted to ONNX and stored as float16
+(export_ema.py --precision fp16-weights); the model equation and the computation precision are unchanged.
+ONNX Runtime 1.23.2 MIT plus ThirdPartyNotices:
+https://github.com/microsoft/onnxruntime/tree/v1.23.2
+Keep license texts, third-party notices and model provenance with distributions.
