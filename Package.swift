@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "YolbilMobileSDK",
-            url: "https://artifactory.basarsoft.com.tr/artifactory/generic-dev-local/pods/yolbil/YolbilMobileSDK/0.0.0009999/YolbilMobileSDK.xcframework.zip",
-            checksum: "162dc7b3733514bca431e31c01cb2c67e9f93fb1456fa1082dc88ecd6f24e6a8"
+            url: "https://artifactory.basarsoft.com.tr/artifactory/generic-dev-local/pods/yolbil/YolbilMobileSDK/0.0.00099991/YolbilMobileSDK.xcframework.zip",
+            checksum: "7e516d876282bc8c6a07e357d1eca8781405c22b24ab17716ffbc893b586e7d8"
         ),
         
         .binaryTarget(
